@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+<style>.n{font:800 100px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#5EF29A;text-anchor:middle}.l{font:600 32px 'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif;fill:#F7E8CC;text-anchor:middle}</style>
+<rect width="800" height="460" rx="28" fill="#011C2E"/>
+<path d="M0 222c110-20 200 6 330-2s290-18 470 4" fill="none" stroke="#1F8A78" stroke-width="4"/>
+<text class="n" x="200" y="130">27</text><text class="l" x="200" y="178">changes merged</text><text class="n" x="600" y="130">5</text><text class="l" x="600" y="178">outside projects</text><text class="n" x="200" y="340">358</text><text class="l" x="200" y="388">pull requests in all</text><text class="n" x="600" y="340">152</text><text class="l" x="600" y="388">marketplace downloads</text></svg>
