@@ -1,0 +1,1 @@
+<img src="assets/banner.webp" width="100%" alt="Screen-print style night scene: green and violet northern lights over snowy mountains, a glowing cabin by a lake with a friendly loch serpent, and Beanie in a green shark hood beside a small orange robot holding a lantern">
